@@ -1,4 +1,3 @@
-# Guides page.
-# Stephen Williams
+# Guides page
 
 ## Getting server access within your local file system
