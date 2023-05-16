@@ -1,13 +1,13 @@
-### Guides page.
-## Stephen Williams
+# Guides page.
+# Stephen Williams
 
 ## Getting server access within your local file system.
 
-# Windows
+### Windows
 
 _TBD_
 
-# Mac OS - Updated: 05/16/23
+### Mac OS - Updated: 05/16/23
 
 To add the server to your system first open the Finder app.
 On the top bar of the screen click on 'go' and then 'Connect to server...' or use cmnd-G.
